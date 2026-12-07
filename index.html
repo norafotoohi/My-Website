@@ -9,13 +9,15 @@
 <body>
 
   <nav>
-    <button onclick="loadPage('pages/home.html')">Home</button>
-    <button onclick="loadPage('pages/about.html')">About</button>
+    <button onclick="loadPage('home')">Home</button>
+    <button onclick="loadPage('about')">About</button>
   </nav>
 
-  <p id="titleName"></p>
+  <div id="content-area"></div>
   
 
-  <script src="app.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/about.js"></script>
 </body>
 </html>
